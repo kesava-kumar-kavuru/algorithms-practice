@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chase Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>AI Chase Game</h1>
+    <p class="subtitle">Powered by A* Search Algorithm</p>
+    <p class="hint">Use arrow keys or the buttons to move.</p>
+
+    <div id="grid" class="grid"></div>
+
+    <div class="difficulty">
+      <label for="difficulty">Difficulty</label>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+    </div>
+
+    <div class="controls">
+      <button class="btn" data-dr="-1" data-dc="0">⬆️</button>
+      <div>
+        <button class="btn" data-dr="0" data-dc="-1">⬅️</button>
+        <button class="btn" data-dr="0" data-dc="1">➡️</button>
+      </div>
+      <button class="btn" data-dr="1" data-dc="0">⬇️</button>
+    </div>
+
+    <div id="status"></div>
+    <button id="play-again" class="btn play-again">Play Again</button>
+  </div>
+
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>
